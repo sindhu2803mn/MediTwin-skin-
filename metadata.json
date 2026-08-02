@@ -1,0 +1,6 @@
+{
+  "name": "MediTwin Skin",
+  "description": "AI-assisted digital twin platform for skin disease monitoring and clinical decision support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

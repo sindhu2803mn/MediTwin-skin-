@@ -1,0 +1,100 @@
+{
+  "app": {
+    "title": "MediTwin Skin",
+    "subtitle": "AI-Assisted Digital Twin Platform for Skin Disease Monitoring",
+    "disclaimer": "AI-assisted clinical decision support — not a diagnostic device. All findings require clinician review."
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "workflow": "Workflow",
+    "about": "About",
+    "doctorLogin": "Doctor Portal",
+    "patientLogin": "Patient Portal",
+    "logout": "Logout",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "badge": "MEDHA MEDITHON 2026 Prototype",
+    "title": "Continuous Digital Twin Care for Clinical Dermatology",
+    "description": "Transform static spot checks into longitudinal digital twin tracking. AI-assisted lesion progress, multi-modal severity scoring, and collaborative clinician oversight.",
+    "doctorCta": "Doctor Dashboard",
+    "patientCta": "Patient Portal",
+    "stat1": "Longitudinal Digital Twin Tracking",
+    "stat2": "Multi-Modal Severity Scoring",
+    "stat3": "Bilingual Care Support"
+  },
+  "features": {
+    "title": "Key Platform Capabilities",
+    "feat1Title": "Digital Twin Longitudinal Map",
+    "feat1Desc": "Track lesion morphological transformation from Day 1 to Day 30 with automated registration and healing trajectory visualizers.",
+    "feat2Title": "TriageCare AI Engine",
+    "feat2Desc": "Structured mock triage with severity levels, urgency tiers, and explainable feature highlights for clinician validation.",
+    "feat3Title": "Shared Doctor-Patient View",
+    "feat3Desc": "Synchronized clinical timelines so patients stay informed and clinicians make data-driven treatment adjustments.",
+    "feat4Title": "Multi-Lingual Care Access",
+    "feat4Desc": "Built with native English and Kannada support to break language barriers in rural and regional healthcare clinics."
+  },
+  "workflow": {
+    "title": "Clinical Workflow Diagram",
+    "step1Title": "1. Patient Image Upload",
+    "step1Desc": "Patient or clinical assistant captures standard lighting dermoscopic image.",
+    "step2Title": "2. AI Triage & Analysis",
+    "step2Desc": "TriageCare AI model runs morphological feature extraction & severity estimate.",
+    "step3Title": "3. Digital Twin Update",
+    "step3Desc": "Lesion digital twin model registers new visit point onto healing timeline curve.",
+    "step4Title": "4. Clinician Review",
+    "step4Desc": "Dermatologist reviews AI findings, notes, adjusts treatment plan & informs patient."
+  },
+  "auth": {
+    "doctorLoginTitle": "Doctor Portal Sign In",
+    "doctorRegisterTitle": "Doctor Account Registration",
+    "patientLoginTitle": "Patient Portal Sign In",
+    "patientRegisterTitle": "Patient Account Registration",
+    "adminLoginTitle": "Admin System Access",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "hospitalId": "Hospital / Clinic ID",
+    "otpPlaceholder": "SMS OTP Code (v1 verification placeholder - bypass active)",
+    "loginBtn": "Sign In to Portal",
+    "registerBtn": "Create Account & Register",
+    "forgotPassword": "Forgot Password?",
+    "resetSent": "Password reset instructions sent to your email.",
+    "submitting": "Authenticating...",
+    "doctorRoleMismatch": "This account is not registered as a doctor.",
+    "patientRoleMismatch": "This account is not registered as a patient.",
+    "adminRoleMismatch": "This account is not registered as an administrator.",
+    "notAuthorized": "Access Denied: You do not have permission to view this section.",
+    "switchRole": "Switch Portal Role"
+  },
+  "doctor": {
+    "dashboardTitle": "Clinical Overview Dashboard",
+    "todayPatients": "Today's Active Patients",
+    "criticalCases": "Critical Triage Cases",
+    "recentUploads": "Recent Image Uploads",
+    "searchPlaceholder": "Search patients by name, condition, or status...",
+    "patientList": "Patient Register",
+    "uploadImage": "Upload Clinical Image",
+    "dragDropText": "Drag and drop skin lesion image here, or click to browse",
+    "analyzeBtn": "Run TriageCare AI Analysis",
+    "notesLabel": "Clinical Progress Notes"
+  },
+  "patient": {
+    "dashboardTitle": "Your Skin Health Digital Twin",
+    "healingPercentage": "Current Healing Progress",
+    "uploadFollowUp": "Upload Follow-Up Image",
+    "aiReport": "Latest AI Triage Findings",
+    "pastVisits": "Visits & Healing Timeline",
+    "beforeAfter": "Before & After Image Comparison"
+  },
+  "ai": {
+    "mockNotice": "Simulated AI prediction for clinical decision support framework validation.",
+    "confidence": "AI Confidence Score",
+    "severity": "Severity Grade",
+    "urgency": "Urgency Level",
+    "explainability": "Model Explainability Highlights",
+    "differentials": "Differential Diagnoses (Probabilities)"
+  }
+}
